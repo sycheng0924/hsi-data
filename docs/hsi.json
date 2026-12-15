@@ -1,4 +1,4 @@
-{"source":"HKEX Daily Quotations and Securities Statistics Archive; history closes from Eastmoney","turnover":"HKEX Main Board total trading value, HKD","updated":"2026-12-15T09:59:04Z","columns":["date","close","prevClose","turnover","halfDay"],"rows":[["2016-01-04",21327.12,21914.4,73844085313,0],
+{"source":"HKEX Daily Quotations and Securities Statistics Archive; history closes from Eastmoney","turnover":"HKEX Main Board total trading value, HKD","updated":"2026-12-15T19:45:01Z","columns":["date","close","prevClose","turnover","halfDay"],"rows":[["2016-01-04",21327.12,21914.4,73844085313,0],
 ["2016-01-05",21188.72,21327.12,72435212309,0],
 ["2016-01-06",20980.81,21188.72,75175371143,0],
 ["2016-01-07",20333.34,20980.81,107199716521,0],
@@ -2691,4 +2691,5 @@
 ["2026-12-09",22443.29,22552.78,156073292724,0],
 ["2026-12-10",22424.43,22443.29,181668277011,0],
 ["2026-12-11",22227.41,22424.43,214300368001,0],
-["2026-12-14",22332.37,22227.41,172244626171,0]]}
+["2026-12-14",22332.37,22227.41,172244626171,0],
+["2026-12-15",22126.36,22332.37,165792612791,0]]}
