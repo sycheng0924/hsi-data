@@ -33,6 +33,16 @@ class ParseSheetTest(unittest.TestCase):
         self.assertEqual(row["prevClose"], 23867.74)
         self.assertEqual(row["halfDay"], 1)
 
+    def test_real_half_day_shows_dash_for_afternoon_close(self):
+        row = hsidata.parse_sheet(fixture("d261224e.htm"))
+        self.assertEqual(row, {
+            "date": "2026-12-24",
+            "close": 22697.41,
+            "prevClose": 22593.49,
+            "turnover": 93402677646,
+            "halfDay": 1,
+        })
+
     def test_unrelated_page(self):
         self.assertIsNone(hsidata.parse_sheet("<html>Page not found</html>"))
 

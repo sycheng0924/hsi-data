@@ -60,10 +60,13 @@ def parse_sheet(text):
     date = re.search(r"DATE:\s*(\d{1,2} [A-Z]{3} \d{4})", text)
     if not (m and hsi and date):
         return None
-    nums = [_num(x) for x in hsi.group(1).split()]
-    # Full day: morning close, close, prev close, change, %change. Half day: no afternoon close.
-    if len(nums) not in (4, 5):
+    # Full day: morning close, close, prev close, change, %change.
+    # Half day: the session without trading shows "-" (or is left out).
+    cells = hsi.group(1).split()
+    sessions = [x for x in cells[:-3] if x != "-"]
+    if len(cells) not in (4, 5) or not sessions:
         return None
+    nums = [_num(x) for x in sessions + cells[-3:]]
     prev, change = nums[-3], nums[-2]
     return {
         "date": dt.datetime.strptime(date.group(1), "%d %b %Y").date().isoformat(),
